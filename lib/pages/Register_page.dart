@@ -1,33 +1,42 @@
+import 'package:chatapp/constants.dart';
+import 'package:chatapp/pages/logIn_page.dart';
 import 'package:chatapp/widgets/costum_text_field.dart';
 import 'package:chatapp/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 
 class RegisterPage extends StatelessWidget {
-  const RegisterPage({super.key});
+   RegisterPage({super.key});
+
+  static String id = 'registerPage';
+
 
   @override
   Widget build(BuildContext context) {
     return  Scaffold(
-      backgroundColor: Color(0xff2B475E),
+      backgroundColor: kPrimaryColor,
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 8),
-        child: Column(
+        child: ListView(
           children: [
-            Spacer(
-              flex: 1,
-            ),
-            Image.asset('assets/images/Screenshot 2026-04-15 172725.png'),
-            Text(
-              'Scholar Chat',
-              style: TextStyle(
-                fontSize: 32,
-                color: Colors.white,
-                fontFamily: 'pacifico',
+           SizedBox(height: 75),
+            Image.asset(
+              'assets/images/Screenshot 2026-04-15 172725.png',
+              height: 100,
               ),
-              ),
-            Spacer(
-              flex: 1,
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  'Scholar Chat',
+                  style: TextStyle(
+                    fontSize: 32,
+                    color: Colors.white,
+                    fontFamily: 'pacifico',
+                  ),
+                  ),
+              ],
             ),
+            SizedBox(height: 75),
             Row(
               children: [
                 Text(
@@ -67,17 +76,20 @@ class RegisterPage extends StatelessWidget {
                     color: Colors.white,
                   ),
                   ),
-                  Text(
-                    '  Login',
-                    style: TextStyle(
-                      color: Color(0xffC7EDE6),
-                    ),
-                    ),
+                  GestureDetector(
+                    onTap:() {
+                      Navigator.pop(context);
+                    },
+                    child: Text(
+                      '  Login',
+                      style: TextStyle(
+                        color: Color(0xffC7EDE6),
+                      ),
+                      ),
+                  ),
               ],
             ),
-             Spacer(
-              flex: 2,
-            ),
+            
           ],
         ),
       ),

@@ -1,34 +1,46 @@
+import 'package:chatapp/constants.dart';
 import 'package:chatapp/pages/Register_page.dart';
 import 'package:chatapp/widgets/costum_text_field.dart';
 import 'package:chatapp/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 
 class LoginPage extends StatelessWidget {
-  const LoginPage({super.key});
+   LoginPage({super.key});
 
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xff2B475E),
+      backgroundColor: kPrimaryColor,
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 8),
-        child: Column(
+        child: ListView(
           children: [
-            Spacer(
-              flex: 1,
+            SizedBox(
+              height: 75,
             ),
-            Image.asset('assets/images/Screenshot 2026-04-15 172725.png'),
-            Text(
-              'Scholar Chat',
-              style: TextStyle(
-                fontSize: 32,
-                color: Colors.white,
-                fontFamily: 'pacifico',
+
+            Image.asset(
+              'assets/images/Screenshot 2026-04-15 172725.png',
+              height: 100,
               ),
-              ),
-            Spacer(
-              flex: 1,
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  'Scholar Chat',
+                  style: TextStyle(
+                    fontSize: 32,
+                    color: Colors.white,
+                    fontFamily: 'pacifico',
+                  ),
+                  ),
+              ],
             ),
+             const SizedBox(
+              height: 75,
+            ),
+          
             Row(
               children: [
                 Text(
@@ -70,9 +82,7 @@ class LoginPage extends StatelessWidget {
                   ),
                   GestureDetector(
                     onTap: () {
-                      Navigator.push(context, MaterialPageRoute(builder: (context){
-                        return RegisterPage();
-                      },),);
+                      Navigator.pushNamed(context, RegisterPage.id);
                     },
                     child: Text(
                       '  Register',
@@ -83,9 +93,7 @@ class LoginPage extends StatelessWidget {
                   ),
               ],
             ),
-             Spacer(
-              flex: 2,
-            ),
+            
           ],
         ),
       ),

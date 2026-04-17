@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935523970877",
+    "project_id": "salam-chatapp-2026-e81aa",
+    "storage_bucket": "salam-chatapp-2026-e81aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935523970877:android:38cd3284ed6c0c6f9f5f54",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-JYjbtl2eSmGOyPr_Fdi5UGyDTitpZjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
