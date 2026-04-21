@@ -1,13 +1,20 @@
 import 'package:flutter/material.dart';
 
-class CostumTextField extends StatelessWidget {
-   CostumTextField({super.key, this.hintText});
-
+class CostumFormTextField extends StatelessWidget {
+   CostumFormTextField({this.onChange ,super.key, this.hintText});
+  
+  Function(String)? onChange;
   String? hintText;
 
   @override
   Widget build(BuildContext context) {
-    return TextField(
+    return TextFormField(
+          validator: (data){
+            if(data!.isEmpty){
+              return 'field is required';
+            }
+          },
+          onChanged: onChange ,
            decoration: InputDecoration(
             hintText: hintText,
             hintStyle: TextStyle(

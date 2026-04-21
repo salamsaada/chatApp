@@ -1,4 +1,5 @@
 import 'package:chatapp/firebase_options.dart';
+import 'package:chatapp/pages/Chat_page.dart';
 import 'package:chatapp/pages/Register_page.dart';
 import 'package:chatapp/pages/logIn_page.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -19,10 +20,11 @@ class ChatApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       routes: {
-        'LogInPage' : (context) => LoginPage(),
+         LoginPage.id : (context) => LoginPage(),
          RegisterPage.id : (context) => RegisterPage(),
+         ChatPage.id : (context) => ChatPage(),
       },
-      initialRoute: 'LogInPage',
+      initialRoute: LoginPage.id,
     );
   }
 }
